@@ -1,3 +1,5 @@
+StormSlide login möglichkeit
+
 ## Registrierung
 
 - Benutzer sendet ein JSON mit der E-Mail und dem Passwort.
