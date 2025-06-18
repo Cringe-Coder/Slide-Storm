@@ -1,5 +1,3 @@
-# Slide Storm Login Möglichkeiten
-
 ## Registrierung
 
 - Benutzer sendet ein JSON mit der E-Mail und dem Passwort.
