@@ -51,10 +51,10 @@ pip install -r requirements.txt
 * Die aktuelle Ablage in der Kommandozeile ist 'Applikation/Frontend'
 
 ### Bash
-npm start
+npm run dev
 
 ### PowerShell
-npm start
+npm run dev
 
 ## Backend
 
@@ -64,10 +64,10 @@ npm start
 * .venv ist aktiviert
 
 ### Bash
-python manage.py runserver
+python3 manage.py runserver
 
 ### PowerShell
-python manage.py runserver
+python3 manage.py runserver
 
 # Verwaltung der Entwicklungsumgebung
 Es ist wichtig, dass Änderungen in der Entwicklungsumgebung entsprechend in das Repository übetragen werden!
