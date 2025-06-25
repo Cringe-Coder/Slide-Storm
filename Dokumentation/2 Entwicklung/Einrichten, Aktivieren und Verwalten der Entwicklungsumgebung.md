@@ -72,11 +72,11 @@ python manage.py runserver
 # Verwaltung der Entwicklungsumgebung
 Es ist wichtig, dass Änderungen in der Entwicklungsumgebung entsprechend in das Repository übetragen werden!
 
-## Frontend
+<!-- ## Frontend
 
 ## Backend
 
-### Installieren weiterer Python Pakete
+### Installieren weiterer Python Pakete -->
 
 #### Voraussetzungen
 * das .venv ist aktiviert und in Ordnung
