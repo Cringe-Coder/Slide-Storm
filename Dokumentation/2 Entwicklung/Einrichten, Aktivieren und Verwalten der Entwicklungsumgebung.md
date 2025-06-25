@@ -18,7 +18,7 @@ git clone https://github.com/CyberMammut/SlideStorm.git
 
 ### Voraussetzungen
 * Node.js und npm sind lokal installiert
-* Die aktuelle Ablage in der Kommandozeile ist 'StormSlide App/Frontend'
+* Die aktuelle Ablage in der Kommandozeile ist 'Applikation/Frontend'
 
 ### Bash
 npm install
@@ -30,7 +30,7 @@ npm install
 
 ### Voraussetzungen
 * Python3 und pip sind lokal installiert
-* Die aktuelle Ablage in der Kommandozeile ist 'StormSlide App/Backend'
+* Die aktuelle Ablage in der Kommandozeile ist 'Applikation/Backend'
 
 ### Bash
 python3 -m venv .venv
@@ -48,7 +48,7 @@ pip install -r requirements.txt
 
 ### Voraussetzungen
 * Die aktuelle lokale Entwicklungsumgebung wurde wie beschrieben installiert
-* Die aktuelle Ablage in der Kommandozeile ist 'StormSlide App/Frontend'
+* Die aktuelle Ablage in der Kommandozeile ist 'Applikation/Frontend'
 
 ### Bash
 npm start
@@ -60,7 +60,7 @@ npm start
 
 ### Voraussetzungen
 * Die aktuelle lokale Entwicklungsumgebung ist installiert
-* Die aktuelle Ablage in der Kommandozeile ist 'StormSlide App/Backend'
+* Die aktuelle Ablage in der Kommandozeile ist 'Applikation/Backend'
 * .venv ist aktiviert
 
 ### Bash
