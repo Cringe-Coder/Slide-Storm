@@ -91,6 +91,7 @@ pip install 'Paketname'
 
 #### Voraussetzungen
 * das .venv ist aktiviert und in Ordnung
+* Die aktuelle Ablage in der Kommandozeile ist 'Applikation/Backend'
 
 #### Bash
 pip freeze > requirements.txt
