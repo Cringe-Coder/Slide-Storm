@@ -33,14 +33,14 @@ npm install
 * Die aktuelle Ablage in der Kommandozeile ist 'Applikation/Backend'
 
 ### Bash
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
+python3 -m venv .venv  
+source .venv/bin/activate  
+pip install -r requirements.txt  
 
 ### Powershell
-python3 -m venv .venv
-.\.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
+python3 -m venv .venv  
+.\.venv\Scripts\Activate.ps1  
+pip install -r requirements.txt  
 
 # Aktivieren der lokalen Entwicklungsumgebung
 
