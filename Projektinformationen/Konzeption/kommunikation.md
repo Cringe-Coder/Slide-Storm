@@ -11,10 +11,10 @@ Das HTTP-Protokoll ist das Standardprotokoll für die Kommunikation zwischen Kli
 * Clientanfragen und Serverantworten für die Startseite sowie dynamisch geladenen Inhalte (React SPA)
 * Benutzerauthentifizierung und Kontenverwaltung
 * Erstellen und Verwalten von Inhalten durch Benutzer
-* Initialisierung der iteraktiven Echtzeitdiensten
+* Initialisierung der iteraktiven Gruppensitzungen
 
 #### Implementierung Serverseite
-In Django kann das Django REST framework (DRF) verwendet werden um eine RESTful API zu implementieren. Damit kann für die Kommunikation JSON über HTTP versendet, empfangen und verarbeitet werden.
+In Django kann das Django REST framework (DRF) verwendet werden um eine RESTful API zu implementieren. Damit kann für die Kommunikation JSON über das HTTP-Protokoll versendet, empfangen und verarbeitet werden.
 
 https://www.django-rest-framework.org/
 
@@ -55,7 +55,7 @@ In Django können Django Channels verwenden werden, um eine Echtzeitkommunikatio
 
 https://channels.readthedocs.io/en/stable/
 
-Django Channels basiert auf ASGI (Asynchronous Server Gateway Interface) und erfordert daher einen ASGI-kompatiblen Server wie Daphne oder uvicorn. Im Unterschied zu WSGI ermöglicht ASGI eine gleichzeitige Verarbeitung mehrerer Verbindungen und unterstützt asynchrone Programmierung. Um Blockierungen und Latenzen in der Echtzeitkommunikation zu vermeiden, sollten langlaufende oder blockierende Vorgänge (z.B. Datenbankabfragen) asynchron oder über Hintergrundprozesse (z.B. Workerthreads) abgewickelt werden.
+Django Channels basiert auf ASGI (Asynchronous Server Gateway Interface) und erfordert daher einen ASGI-kompatiblen Server wie Daphne oder uvicorn. Im Unterschied zu WSGI ermöglicht ASGI eine gleichzeitige Verarbeitung mehrerer Verbindungen und unterstützt asynchrone Programmierung. Um Blockierungen und Latenzen in der Echtzeitkommunikation zu vermeiden, sollten langlaufende oder blockierende Vorgänge (z.B. Datenbankabfragen) asynchron oder über Hintergrundprozesse abgewickelt werden.
 
 Wenn die Applikation so gestaltet wird, dass eine Interprozesskommunikation notwendig ist, muss ein Channel Layer implementiert werden. Django Channels bietet hierfür standardmäßig Support für Redis durch channels_redis. Sollte Redis aus lizenzrechtlichen oder betrieblichen Gründen nicht infrage kommen, kann ein alternativer Channel-Layer entwickelt oder ein kompatibler Redis-Ersatz verwendet werden.
 
@@ -82,7 +82,7 @@ Für beide Protokolle muss ein Mechanismus zur Authentifizierung der Benutzer im
 
 ### HTTP
 Bei HTTP-Kommunikation stehen folgende Optionen zur Verfügung;
-* Session-basierte Authentifizierung (klassisch, Cookie + CSRF-Schutz)
+* Session-basierte Authentifizierung (Cookie + CSRF-Schutz)
 * Token-basierte Authentifizierung (z.B. JSON Web Token (JWT))
 * OAuth2/OpenID Connect (für Drittanbieterdienste)
 
