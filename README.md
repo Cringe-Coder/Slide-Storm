@@ -1,5 +1,8 @@
 # SlideStorm – Projektdokumentation
 
+## 🗓️ Projektziel
+Unser Ziel ist es, bis zum **31. Juli 2025** einen funktionierenden Prototypen des SlideStorm Tools bereitzustellen.
+
 ## 📁 Ordnerstruktur
 
 - `app/` – Hauptprojekt
