@@ -1,6 +1,6 @@
-# 🧩 UX-Konzept: Oberflächen, Screens & Interaktionen
+# 🧩 IxD-Konzept: Oberflächen, Screens & Interaktionen
 
-Diese Datei beschreibt **alle Aufgaben** rund um UX/UI in unserem Projekt. Sie ist die gemeinsame Grundlage für Designentscheidungen, Wireframes und die spätere Umsetzung.
+Diese Datei beschreibt **alle Aufgaben** rund um UX: Interaction Design in unserem Projekt.
 
 ---
 
@@ -24,8 +24,8 @@ Wir definieren alle Oberflächen, Ansichten, Buttons, Interaktionen und Rollen �
 
 ---
 
-## 🗂️ Erwartete Deliverables pro UX-Auftrag
-Jede UX-Aufgabe (z. B. "Hosting Quizz") soll folgendes beinhalten:
+## 🗂️ Erwartete Deliverables pro IxD-Auftrag
+Jede IxD-Aufgabe (z. B. "Hosting Quizz") soll folgendes beinhalten:
 
 ### 1. **Kurze Beschreibung**
 - Was macht der User?
@@ -41,25 +41,16 @@ Jede UX-Aufgabe (z. B. "Hosting Quizz") soll folgendes beinhalten:
 - Schritt für Schritt: Was passiert wann? (Button clicks, actions etc..)
 - Was triggert was?
 
-### 4. **Fragen an das Team (optional)**
-- Was ist noch unklar? (Frage ans team? Meeting nötig?)
-- Gibt es Varianten? (Varianten vorzeigen, gemeinsam entscheiden)
-
-### 5. **Freiraum für eigene Ideen**
-- Möchtest du etwas vorschlagen oder verbessern? Go for it!
-
-> 🔁 Ziel: wichtig ist dass **Jede Aktion** nachvollziehbar beschrieben ist, um später "Entitäten" zu definieren ein ERD zu erstellen und API zu planen.
-
 ---
 
 ## ✅ Definition of Done (DoD)
-Ein UX-Auftrag gilt als **"done"**, wenn:
+Ein IxD-Auftrag gilt als **"done"**, wenn:
 
 - Alle Views/Screens für diese Aufgabe grob skizziert wurden
 - Pro Screen ist klar: Buttons, Verhalten, Daten, Actions..
 - Ablauf verständlich ist (auch für Devs)
 - Screens für **mobile und/oder desktop** (mindestens eines!) sichtbar gemacht wurden
-- Das Ergebnis in der Projekt-Dokumentation (GitHub) abgelegt wurde (z. B. als `.md`, PDF oder Foto)
+- Das Ergebnis in der Projekt-Dokumentation (GitHub) abgelegt wurde (z. B. als `.md`, PDF oder Foto) --> 02_konzept\ux\ux_interaktion_design
 
 ---
 
