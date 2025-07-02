@@ -9,6 +9,8 @@
 
 ---
 
+## Branches
+
 | **Branch**   | **Zweck**                                                |
 |--------------|----------------------------------------------------------|
 | `main`       | Enthält nur den Stand, der den Stakeholdern vorgestellt wurde (stabil, produktiv) |
