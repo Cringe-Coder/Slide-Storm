@@ -26,19 +26,19 @@ Das neue System soll langfristig eingesetzt werden, intern betreibbar sein, kein
 
 | ID | Anforderung | Abnahmekriterium | Relevanz |
 |----|-------------|------------------|----------|
-| A01 | Quiz erstellen | Quiz erstellt mit Titel, Fragen, Antworten | Muss |
-| A02 | Lobby erstellen | Lobby mit eindeutiger ID wird erstellt | Muss |
-| A03 | Quiz beitreten | User tritt via Lobby-ID bei | Muss |
-| A04 | Quiz speichern | Quiz wird gespeichert (z. B. Datei) | Muss |
-| A05 | Quiz laden | Quiz wird geladen, Inhalte stimmen | Soll |
-| A06 | Login | User-ID wird erkannt, Login funktioniert | Soll |
-| A07 | Quiz starten | Host startet Quiz manuell | Muss |
-| A08 | Auflösung richtige Antwort | Richtige Antwort wird angezeigt | Soll |
-| A09 | Auflösung Abstimmung | Stimmenanzeige sichtbar | Soll |
-| A10 | Gruppenauswertung | Ranking wird angezeigt | Muss |
-| A11 | Weiter zur nächsten Frage | Manuell nächste Frage anzeigen | Muss |
-| A12 | Frage beantworten | Anzeige von Frage + Antworten, Antwortmöglichkeit gegeben | Muss |
-| A13 | Quiz teilen | Andere Benutzer können Quiz abrufen | Muss |
+| A01 | Als User kann ich ein Quiz erstellen, um es später hosten zu können. | Quiz erstellt mit Titel, Fragen, Antworten, Bilder | Muss |
+| A02 | Als User kann ich eine Lobby erstellen, um ein Quiz zu hosten. | Lobby mit eindeutiger ID wird erstellt und verbunden | Muss |
+| A03 | Als User kann ich einer Lobby beitreten, um am Quiz teilzunehmen. | User tritt via Lobby-ID der richtigen bei | Muss |
+| A04 | Als User kann ich ein Quiz speichern, um es wiederzuverwenden. | Quiz wird in der DB gespeichert | Muss |
+| A05 | Als User kann ich ein Quiz laden, um es hosten zu können. | Quiz wird geladen, Inhalte stimmen | Soll |
+| A06 | Als User kann ich mich einloggen, um Quiz zu speichern/laden. | Logindaten Korrekt, asoziierung richtige ID | Soll |
+| A07 | Als User (Host) kann ich das Quiz starten, um zu bestimmen wann es starten. | Quiz startet auf knopfdruck vom Host | Muss |
+| A08 | Als User erhalte ich die Auflösung der Frage, um die richtige Antwort einzusehen. | Richtige Antwort wird angezeigt | Soll |
+| A09 | Als User erhalte ich die Auflösung der Frage, um die abgegebenen Antworten einzusehen. | Wie viele wofür gestimmt haben wird angezeigt | Soll |
+| A10 | Als User erhalte ich die Auflösung der Frage, um das Gruppenranking einzusehen. | Ranking wird angezeigt und angepasst | Muss |
+| A11 | Als User (Host) kann ich das Quiz weiterführen, um die nächste Frage zu startet. | Host kann durch knopfdruch nächste Frage starten | Muss |
+| A12 | Als User werden mir Frage und Antwortmöglichkeiten angezeigt, um Fragen zu beantworten. | Wenn Frage, Antworten, Bild richtig angezeigt wird | Muss |
+| A13 | Als User möchte ich meine Quiz teilen können, um es anderen Usern zur Verfügung zu stellen. | TBD ob sharing oder export/import | Muss |
 
 ---
 
