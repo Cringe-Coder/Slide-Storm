@@ -1,3 +1,14 @@
+# SlideStorm – Branches Konzept
+
+## Ziel / Zweck
+
+- Strukturierte und nachvollziehbare Entwicklung  
+- Fehler vermeiden durch getrennte Entwicklungsbereiche  
+- Sicherstellen, dass nur getestete und freigegebene Versionen weitergegeben werden  
+- Klare Verantwortlichkeiten und Zuständigkeiten pro Branch  
+
+---
+
 | **Branch**   | **Zweck**                                                |
 |--------------|----------------------------------------------------------|
 | `main`       | Enthält nur den Stand, der den Stakeholdern vorgestellt wurde (stabil, produktiv) |
