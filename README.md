@@ -67,14 +67,14 @@ Wir sind ein Team von Lernenden im 1./2. Lehrjahr.
 
 | Name (Alias) | Rolle                     |
 |--------------|---------------------------|
-| AT | UX, TBD     |
-| ED | DB, TBD                    |
-| FE| TBD                    |
-| JB| TBD                    |
-| LV| TBD                    |
-| MS| Koordination, Backend                    |
-| SZ| Backend, TBD                    |
-| TL| Stakeholder                    |
+| AT | SCRUM Master |
+| ED | DEV (DB, TBD) |
+| FE| DEV (TBD) |
+| JB| DEV (TBD) |
+| LV| DEV (TBD) |
+| MS| DEV (Backend, TBD) |
+| SZ| DEV (Backend, TBD) |
+| TL| Stakeholder / PO |
 
 
 ---
@@ -82,4 +82,4 @@ Wir sind ein Team von Lernenden im 1./2. Lehrjahr.
 ## 📨 Kontakt & Übergabe
 
 Dieses Projekt soll **auch von anderen Lernenden fortgesetzt** werden können.  
-→ Bei Fragen bei [@mgsmsh](https://github.com/mgsmsh) melden.
+→ Bei Fragen bei [@Tim-Leibacher](https://github.com/Tim-Leibacher)) melden.
