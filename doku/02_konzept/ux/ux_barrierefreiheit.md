@@ -152,49 +152,50 @@ benötigt werden, ausser bei inaktiven Bestandteilen oder wenn das Aussehen des 
 nicht vom Autor geändert wird.
 2. Grafische Objekte: Teile von Grafiken, die zum Verständnis des Inhalts erforderlich sind, es sei denn, eine bestimmte Präsentation
 von Grafiken ist unentbehrlich für die zu vermittelnde Information.
-1.4.12 Text Spacing(AA)
-
-
-
-
-
-
-
-   
-Bei Inhalten, die mit Auszeichnungssprachen implementiert wurden, die die folgenden Textstileigenschaften unterstützt, tritt kein Verlust
-von Inhalt oder Funktionalität auf, wenn alle der folgenden Einstellungen festgelegt und keine andere Stileigenschaft geändert wird:
-1. Zeilenhöhe(Zeilenabstand) mindestens 1,5-mal so gross wie die Schriftgrösse
-2. Abstand zwischen folgenden Absätzen mindestens doppelt so gross wie die Schriftgrösse
-3. Buchstabenabstand (Laufweite) mindestens 0,12-mal die Schriftgrösse
-4. Wortabstand mindestens 0,16-mal der Schriftgrösse
-5. Ausnahme: Menschliche Sprachen (Sprachen die Gesprochen, Geschrieben oder Gezeichnet werden für die Mensch-zu-Mensch Kommunikation) die in
- geschriebenem Text keine oder mehrere dieser Textstileigenschaften verwenden, können sich anpassen, indem sie nur die Eigenschaften verwenden,
- die für diese Kombination aus Sprache und Schrift vorhanden sind.
-1.4.13 Content on Hover or Focus(AA)
-Wenn das Empfangen und anschliessende Entfernen des Mauszeiger- oder Tastaturfokus dazu führt, dass zusätzlicher Inhalt sichtbar und dan
-ausgeblendet wird, gilt Folgendes:
-1. Absetzbar
-Es steht ein Mechanismus zur Verfügung, um den zusätzlichen Inhalt zu verwerfen, ohne den Mauszeiger darüber zu bewegen oder den Tastaturfokus
-zu aktivieren, es sei denn, der zusätzliche Inhalt weist auf einen Eingabefehler hin oder verdeckt oder ersetzt keinen anderen Inhalt.
-2. Schwebefähig
-Wenn durch das Darüberfahren mit dem Mauszeiger der zusätzliche Inhalt ausgelöst werden kann, kann der Mauszeiger über den zusätzlichen
-Inhalt bewegt werden, ohne dass dieser verschwindet.
-3. Hartnäckig
-Der zusätzliche Inhalt bleibt sichtbar, bis der Hover- oder Fokus-Trigger entfernt wird, der Benutzer ihn verwirft
-oder seine Informationen nicht mehr gültig sind.
-4. Ausnahme: Die visuelle Darstellung des zusätzlichen Inhalts wird vom Benutzeragenten gesteuert und nicht vom Autor geändert.
+1.4.12 Textabstand(AA)
+Bei Inhalten, die mit Auszeichnungssprachen implementiert werden, die die folgenden Stileigenschaften für Text unterstützen, kommt es zu keinem
+Verlust von Inhalt oder Funktionalität, wenn man sämtliche folgende Einstellungen vornimmt und keine anderen Stileigenschaft ändert:
+1. Zeilenhöhe (Zeilenabstand) auf mindestens das 1,5-Fache der Schriftgrösse
+2. Abstand nach Absätzen auf mindestens das 2-Fache der Schriftgrösse
+3. Buchstabenabstand (Laufweite) auf mindestens das 0,12-Fache der Schriftgrösse
+4. Wortabstand auf mindestens das 0,16-Fache der Schriftgrösse
+5. Ausnahme: Menschliche Sprachen und Schriften, die eine oder mehrere dieser Texteigenschaften im geschriebenen Text nicht verwenden, können
+dieses Erfolgskriterium erfüllen, indem sie nur die Eigenschaften verwenden, die für diese Kombination von Sprache und Schrift existieren.
+1.4.13 Inhalt beim Überfahren mit dem Zeiger oder Tastaturfokus(Hover oder Focus)(AA)
+Wenn durch das Überfahren mit dem Zeiger oder durch Tastaturfokus zusätzlicher Inhalt sichtbar wird, der anschliessend beim Entfernen des Zeigers
+oder des Tastaturfokus wieder ausgeblendet wird, muss folgendes zutreffen:
+1. Verwerfbar: Es gibt einen Mechanismus, um den zusätzlichen Inhalt zu verwerfen, ohne den Zeiger oder den Tastaturokus zu bewegen, es sei denn,
+der zusätzliche Inhalt kommuniziert einen Eingabefehler oder verdeckt oder ersetzt andere Inhalte nicht.
+2. Überfahrbar: Wenn zusätzlicher Inhalt durch Überfahren mit dem Zeiger ausgelösst werden kann, dann kann der Zeiger über den zusätzlichen
+Inhalt bewegt werden, ohne dass der zusätzliche Inhalt verschwindet.
+3. Beständig: Der zusätzliche Inhalt bleibt sichtbar, bis der Auslöser des Hover oder Fokus entfernt wird, der Benutzer ihn verwirft oder die
+dazugehörige Information nicht mehr gültig ist.
+4. Ausnahme: Die visuelle Darstellung des zusätzlichen Inhalts wird durch den Benutzagenten gesteuert und nicht durch den Autor verändert.
 
 
 
 Prinzip 2: Bedienbar
 
 2.1 Tastaturbedienbar
-2.1.1 Keyboard(A)
-Alle Funktionen müssen per Tastatur bedienbar sein.
-2.1.2 No Keyboard Trap(A)
-Die Tastaturfokussierung darf nicht in einem Element "steckenbleiben".
-2.1.3 Keyboard (No Exception)(AAA)
-Alle Funktionen müssen komplett per Tastatur bedienbar sein.
+2.1.1 Tastatur(A)
+Alle Funktionalitäten des Inhalts sind durch eine Tastaturschnittstelle bedienbar, ohne dass eine Bestimmte Zeiteinteilung für einzelne Tastenanschläge
+erforderlich ist, ausser wenn die zugrunde liegende Funktion Eingaben verlangt, die vom Pfad der Bewegung des Benutzers und nicht nur von den Endpunkten
+abhängig sind.
+2.1.2 Keine Tastaturfalle(A)
+Wenn der Tastaturfokus durch eine Tastaturschnittstelle auf einen Bestandteil der Seite bewegt werden kann, dann kan der Fokus von diesem Bestandteil
+weg bewegt werden, indem man nur die Tastaturschnittstelle benutzt, wenn man dazu mehr als nicht durch Hilfstasten, modifizierte Pfeul- oder Tabulatortasten
+oder andere übliche Ausstiegsmethoden benutzen muss, dann wird der Benutzer über die Methode zum Bewegen des Fokus informiert.
+2.1.3 Tastatur (keine Ausnahme)(AAA)
+Alle Funktionalitäten des Inhalts sind durch eine Tastaturschnittstelle bedienbar, ohne dass eine bestimmte Zeiteinteilung für einzelne
+Tastenanschläge erforderlich ist.
+2.1.4 Zeichentastenbefehle (A)
+Wenn ein Tastaturkürzel im Inhalt nur mit Buchstaben (sowohl Gross- als auch Kleinbuchstaben), Satzzeichen, Zahlen oder Symbolen implementiert ist,
+Dann ist mindestens eine der folgenden Bedienung erfüllt:
+1. Abschaltbar: ein Mechanismus ist verfügbar, um den Befehl abzuschalten.
+2. Neu belegbar: Ein Mechanismus ist verfügbar, um das Tastenkürzel so neu zu belegen, dass er eine oder mehrere nicht druckbare Tasten enthält
+3. Nur bei Fokus aktiv: Das Tastenkürzel für einen Bestandteil der Benutzerschnittstelle ist nur aktiv, wenn dieser Bestandteil den Fokus hat.
+
+
 
 2.2 Ausreichend Zeit
 2.2.1 Timing Adjustable(A)
