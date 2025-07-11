@@ -20,7 +20,7 @@ Der Prototyp soll:
 | Woche | Phase         | Kommentar                          |
 |--------|----------------|-------------------------------------|
 | KW27   | Konzept (UX: Interaction Design)   | Aufgaben verteilt, Check-In geplant, Arbeit an IxD und ERD |
-| KW28   | Konzept   | TBD   |
+| KW28   | Realisierung   | RasPI vorbereiten   |
 
 ---
 
