@@ -75,6 +75,7 @@ Wir sind ein Team von Lernenden im 1./2. Lehrjahr.
 | MS| DEV (Backend, TBD) |
 | SZ| DEV (Backend, TBD) |
 | TL| Stakeholder / PO |
+| RG | DEV (TBD) |
 
 
 ---
