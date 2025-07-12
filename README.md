@@ -76,5 +76,4 @@ Wir sind ein leidenschaftliches Team von Lernenden im ersten und zweiten Lehrjah
 
 
 ## Lizenz
-
-Dieses Projekt ist unter der **MIT-Lizenz** lizenziert. Weitere Details finden Sie in der `LICENSE`-Datei in diesem Repository.
+Dieses Projekt ist unter der GNU Affero General Public License (AGPLv3) lizenziert. Weitere Details finden Sie in der LICENSE-Datei in diesem Repository.
