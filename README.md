@@ -68,14 +68,14 @@ Wir sind ein Team von Lernenden.
 | Name (Alias) | Rolle                     |
 |--------------|---------------------------|
 | AT | PO |
+| TL| Stakeholder |
+| MS| SCRUM MASTER |
 | ED | DEV (TBD) |
 | FE| DEV (TBD) |
 | JB| DEV (TBD) |
 | LV| DEV (TBD) |
 | RG | DEV (TBD) |
-| MS| DEV (Backend, TBD) |
 | SZ| DEV (Backend, TBD) |
-| TL| Stakeholder |
 
 
 ---
