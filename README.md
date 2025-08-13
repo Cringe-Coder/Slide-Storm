@@ -61,6 +61,7 @@ Der Prototyp soll:
 
 ---
 
+
 ## 👥 Team
 
 Wir sind ein Team von Lernenden.  
