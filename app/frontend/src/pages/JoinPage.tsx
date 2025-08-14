@@ -4,9 +4,11 @@ import Button from '../components/Button'
 import Input from '../components/Input'
 import Logo from '../components/Logo'
 import { joinLobby } from '../services/joinService'
+import { useNavigate } from 'react-router'
 
 export default function JoinPage() {
     const [codeInput, setCodeInput] = useState('');
+    const navigate = useNavigate();
 
     return <>
         <p>
@@ -24,9 +26,13 @@ export default function JoinPage() {
         <p>
             <Button
                 text={"Beitreten"}
-                onClick={() => {
-                    if(codeInput.length === 6) {
-                        console.log(joinLobby({ code: codeInput }))
+                onClick={async () => {
+                    if (codeInput.length === 6) {
+                        if (await joinLobby({ code: codeInput })) {
+                            navigate("/join", {
+                                state: { code: codeInput }
+                            });
+                        }
                     } else {
                         console.error("Code has to be 6 digits.")
                     }
