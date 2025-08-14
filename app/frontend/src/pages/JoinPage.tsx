@@ -31,13 +31,21 @@ export default function JoinPage() {
                 text={"Beitreten"}
                 onClick={async () => {
                     if (codeInput.length === 6) {
+
                         setIsLoading(true);
-                        if (await joinLobby({ code: codeInput })) {
-                            setIsLoading(false);
+                        try {
+                            await joinLobby({ code: codeInput })
                             navigate("/join", {
                                 state: { code: codeInput }
                             });
+                        } catch (e: unknown) {
+                            if (e instanceof Error) {
+                                console.error(e.message)
+                            }
+                        } finally {
+                            setIsLoading(false);
                         }
+
                     } else {
                         console.error("Code has to be 6 digits.")
                     }
