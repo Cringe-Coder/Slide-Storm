@@ -1,7 +1,17 @@
 // TODO: add this to env variable
 const BACKEND_URL = 'http://localhost:3000'
 
-export async function apiRequest({ route, method, body, errorMessage }: { route: string, method: string, body: unknown, errorMessage?: string }) {
+export async function apiRequest({
+    route,
+    method,
+    body,
+    errorMessage
+}: {
+    route: string,
+    method: string,
+    body: unknown,
+    errorMessage?: string
+}) {
     const response = await fetch(`${BACKEND_URL}${route}`, {
         method: method,
         headers: {
