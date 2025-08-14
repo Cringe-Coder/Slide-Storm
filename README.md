@@ -76,6 +76,7 @@ Wir sind ein Team von Lernenden.
 | JB| DEV (TBD) |
 | LV| DEV (TBD) |
 | RG | DEV (TBD) |
+| SK | DEV (TBD) |
 | SZ| DEV (Backend, TBD) |
 
 
