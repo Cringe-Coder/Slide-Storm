@@ -25,7 +25,11 @@ export default function JoinPage() {
             <Button
                 text={"Beitreten"}
                 onClick={() => {
-                    console.log(joinLobby({ code: codeInput }))
+                    if(codeInput.length === 6) {
+                        console.log(joinLobby({ code: codeInput }))
+                    } else {
+                        console.error("Code has to be 6 digits.")
+                    }
                 }}
             />
         </p>
