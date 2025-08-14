@@ -1,9 +1,12 @@
+import { useState } from 'react'
 import './App.css'
 import Button from './components/Button'
 import Input from './components/Input'
 import Logo from './components/Logo'
 
 function App() {
+    const [codeInput, setCodeInput] = useState('');
+
     return (
         <>
             <p>
@@ -13,13 +16,16 @@ function App() {
                 <Input
                     type="number"
                     placeholder="123456"
+                    onChange={(e) => {
+                        setCodeInput(e.target.value);
+                    }}
                 />
             </p>
             <p>
                 <Button
                     text={"Beitreten"}
                     onClick={() => {
-                        console.log('asdf')
+                        console.log(codeInput)
                     }}
                 />
             </p>
