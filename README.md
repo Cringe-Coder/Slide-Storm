@@ -61,21 +61,23 @@ Der Prototyp soll:
 
 ---
 
+
 ## 👥 Team
 
-Wir sind ein Team von Lernenden im 1./2. Lehrjahr.  
+Wir sind ein Team von Lernenden.  
 
 | Name (Alias) | Rolle                     |
 |--------------|---------------------------|
-| AT | SCRUM Master |
-| ED | DEV (DB, TBD) |
+| AT | PO |
+| TL| Stakeholder |
+| MS| SCRUM MASTER |
+| ED | DEV (TBD) |
 | FE| DEV (TBD) |
 | JB| DEV (TBD) |
 | LV| DEV (TBD) |
-| MS| DEV (Backend, TBD) |
-| SZ| DEV (Backend, TBD) |
-| TL| Stakeholder / PO |
 | RG | DEV (TBD) |
+| SK | DEV (TBD) |
+| SZ| DEV (Backend, TBD) |
 
 
 ---
