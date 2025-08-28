@@ -1,5 +1,5 @@
 // TODO: add this to env variable
-const BACKEND_URL = 'http://localhost:3000'
+const BACKEND_URL = 'http://localhost:8000'
 
 export async function apiRequest({
     route,
@@ -9,7 +9,7 @@ export async function apiRequest({
 }: {
     route: string,
     method: string,
-    body: unknown,
+    body?: unknown,
     errorMessage?: string
 }) {
     const response = await fetch(`${BACKEND_URL}${route}`, {
@@ -17,7 +17,7 @@ export async function apiRequest({
         headers: {
             'Content-Type': 'application/json'
         },
-        body: JSON.stringify({ body })
+        body: (body ? JSON.stringify({ body }) : undefined)
     })
 
     if (!response.ok) {
