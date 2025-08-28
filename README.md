@@ -20,7 +20,7 @@ Der Prototyp soll:
 | Woche | Phase         | Kommentar                          |
 |--------|----------------|-------------------------------------|
 | KW27   | Konzept (UX: Interaction Design)   | Aufgaben verteilt, Check-In geplant, Arbeit an IxD und ERD |
-| KW28   | Konzept   | TBD   |
+| KW28   | Realisierung   | RasPI vorbereiten   |
 
 ---
 
@@ -61,20 +61,23 @@ Der Prototyp soll:
 
 ---
 
+
 ## 👥 Team
 
-Wir sind ein Team von Lernenden im 1./2. Lehrjahr.  
+Wir sind ein Team von Lernenden.  
 
 | Name (Alias) | Rolle                     |
 |--------------|---------------------------|
-| AT | SCRUM Master |
-| ED | DEV (DB, TBD) |
+| AT | PO |
+| TL| Stakeholder |
+| MS| SCRUM MASTER |
+| ED | DEV (TBD) |
 | FE| DEV (TBD) |
 | JB| DEV (TBD) |
 | LV| DEV (TBD) |
-| MS| DEV (Backend, TBD) |
+| RG | DEV (TBD) |
+| SK | DEV (TBD) |
 | SZ| DEV (Backend, TBD) |
-| TL| Stakeholder / PO |
 
 
 ---
