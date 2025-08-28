@@ -11,17 +11,17 @@ https://docs.djangoproject.com/en/5.2/ref/settings/
 """
 import os
 from pathlib import Path
-from dotenv import load_dotenv
+from dotenv import read_dotenv
 
 BASE_DIR = Path(__file__).resolve().parent.parent  # already in your file
-load_dotenv(BASE_DIR.parent.parent / ".env")       # 👈 find ../../.env
+read_dotenv(BASE_DIR.parent.parent / ".env")       # 👈 find ../../.env
 
 
 # Quick-start development settings - unsuitable for production
 # See https://docs.djangoproject.com/en/5.2/howto/deployment/checklist/
 
 SECRET_KEY = os.getenv("DJANGO_SECRET_KEY", "fallback-secret")
-DEBUG = os.getenv("DEBUG", "False") == "True"
+DEBUG = True
 ALLOWED_HOSTS = os.getenv("ALLOWED_HOSTS", "*").split(",")
 
 # Application definition
@@ -35,6 +35,7 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
     'rest_framework',
+    'lobby',
     'channels',
 ]
 
@@ -73,8 +74,12 @@ ASGI_APPLICATION = "server.asgi.application"
 
 DATABASES = {
     'default': {
-        'ENGINE': 'django.db.backends.sqlite3',
-        'NAME': BASE_DIR / 'db.sqlite3',
+        'ENGINE': 'djongo',
+        'NAME': 'SlideStorm',
+        'ENFORCE_SCHEMA': False,
+        'CLIENT': {
+            'host': 'mongodb+srv://Admin:dXo6dOf513qUuldq@cluster0.diesv1v.mongodb.net/'
+        }
     }
 }
 

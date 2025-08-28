@@ -26,4 +26,5 @@ urlpatterns = [
     path("api-auth/", include("rest_framework.urls")),
     path("healthz/", health),          # <— add this
     path("", health),                  # optional: respond at "/" too
+    path('lobby/', include('lobby.urls'))
 ]
