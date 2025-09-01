@@ -22,9 +22,14 @@ def health(request):
     return HttpResponse("ok")
 
 urlpatterns = [
+<<<<<<< HEAD
     path("admin/", admin.site.urls),
     path("api-auth/", include("rest_framework.urls")),
     path("healthz/", health),          # <— add this
     path("", health),                  # optional: respond at "/" too
     path('lobby/', include('lobby.urls'))
+=======
+    path('admin/', admin.site.urls),
+    path('api/', include('slidestorm.urls'))
+>>>>>>> 952016d448063e529cfacc296d6227a7c26f7531
 ]
