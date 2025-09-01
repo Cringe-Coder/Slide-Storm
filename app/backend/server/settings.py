@@ -77,9 +77,7 @@ DATABASES = {
         'ENGINE': 'djongo',
         'NAME': 'SlideStorm',
         'ENFORCE_SCHEMA': False,
-        'CLIENT': {
-            'host': 'mongodb+srv://Admin:dXo6dOf513qUuldq@cluster0.diesv1v.mongodb.net/'
-        }
+        'MONGO_URI': 'mongodb+srv://Admin:dXo6dOf513qUuldq@cluster0.diesv1v.mongodb.net/'
     }
 }
 
