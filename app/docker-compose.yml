@@ -9,7 +9,7 @@ services:
     ports:
       - "8080:80"
     depends_on:
-      - backend
+      - slidestorm_backend
     networks:
       - app-network
 
