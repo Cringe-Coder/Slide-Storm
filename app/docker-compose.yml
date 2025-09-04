@@ -1,5 +1,5 @@
 services:
-  frontend:
+  slidestorm_frontend:
     container_name: slidestorm_frontend
     build:
       context: ./frontend
@@ -13,7 +13,7 @@ services:
     networks:
       - app-network
 
-  backend:
+  slidestorm_backend:
     container_name: slidestorm_backend
     build:
       context: ./backend
