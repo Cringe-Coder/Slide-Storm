@@ -7,5 +7,5 @@ class SlidestormConfig(AppConfig):
     name = 'slidestorm'
 
     def ready(self):
-        mongo_uri = os.getenv("MONGO", "mongodb://mongodb:27017/slidestorm")
+        mongo_uri = os.getenv("MONGO_URI", "mongodb://localhost:27017/slidestorm")
         connect(host=mongo_uri)
