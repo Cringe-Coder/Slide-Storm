@@ -80,13 +80,11 @@ CORS_ALLOWED_ORIGINS = [
 
 DATABASES = {
     "default": {
-        "ENGINE": "djongo",
-        "NAME": "slidestorm",
-        "CLIENT": {
-            "host": os.getenv("MONGO_URI", "mongodb://localhost:27017/slidestorm"),
-        }
+        "ENGINE": "django.db.backends.sqlite3",
+        "NAME": BASE_DIR / "db.sqlite3",
     }
 }
+
 
 
 
