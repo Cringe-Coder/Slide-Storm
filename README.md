@@ -40,12 +40,6 @@ Befolgen Sie diese Schritte, um SlideStorm auf Ihrem lokalen Rechner für die En
 
 4.  **Entwicklungsserver starten:**
 
-    ```bash
-    npm run dev
-    ```
-
-    Ihre Anwendung sollte nun in Ihrem Browser unter `http://localhost:5173` erreichbar sein.
-
 
 ## Tech Stack
 
@@ -64,15 +58,16 @@ Wir sind ein leidenschaftliches Team von Lernenden im ersten und zweiten Lehrjah
 
 | Mitglied | Rolle                         |
 | :------- | :---------------------------- |
-| AT       | SCRUM Master                  |
-| ED       | DEV (DB, TBD)                 |
-| FE       | DEV (TBD)                     |
-| JB       | DEV (TBD)                     |
-| LV       | DEV (TBD)                     |
-| MS       | DEV (Backend, TBD)            |
-| SZ       | DEV (Backend, TBD)            |
-| TL       | Stakeholder / Product Owner   |
-| RG       | DEV (TBD)                     |
+| AT | PO |
+| TL| Stakeholder |
+| MS| SCRUM MASTER |
+| ED | DEV (TBD) |
+| FE| DEV (TBD) |
+| JB| DEV (TBD) |
+| LV| DEV (TBD) |
+| RG | DEV (TBD) |
+| SK | DEV (TBD) |
+| SZ| DEV (Backend, TBD) |
 
 
 ## Lizenz

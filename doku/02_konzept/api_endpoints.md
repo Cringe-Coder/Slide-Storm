@@ -34,6 +34,7 @@ Jeder der genau beschriebenen Endpoints startet mit `/api/`. Dies ist ein Standa
 | Endpoint | http Method | Parameter | Beschreibung |
 | --- | --- | --- | --- |
 | `/lobby/` | POST | user_id | Eine Lobby erstellen (der Benutzer, welcher die Anfrage macht wird als Host der Lobby gesetzt) |
+| `/lobby/<id>` | GET | - | Fragt ab, ob Lobby existiert. |
 | `/lobby/<id>` | POST | user_id | Lobby beitreten |
 | `/lobby/<id>/players` | GET | - | Alle Teilnehmner eine Quizzes zurückgeben |
 
