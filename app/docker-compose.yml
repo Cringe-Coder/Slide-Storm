@@ -1,0 +1,47 @@
+services:
+  slidestorm_frontend:
+    container_name: slidestorm_frontend
+    build:
+      context: ./frontend
+      dockerfile: dockerfile
+      args:
+        VITE_API_URL: "/api"
+    ports:
+      - "8080:80"
+    depends_on:
+      - slidestorm_backend
+    networks:
+      - app-network
+
+  slidestorm_backend:
+    container_name: slidestorm_backend
+    build:
+      context: ./backend
+      dockerfile: dockerfile
+    command: python manage.py runserver 0.0.0.0:8000
+    ports:
+      - "8000:8000"
+    depends_on:
+      - mongodb
+    environment:
+      - MONGO_URI=mongodb://mongodb:27017
+    networks:
+      - app-network
+
+  mongodb:
+    image: arm64v8/mongo:6.0
+    container_name: slidestorm_mongodb
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+    networks:
+      - app-network
+
+volumes:
+  mongo-data:
+
+networks:
+  app-network:
+    driver: bridge
