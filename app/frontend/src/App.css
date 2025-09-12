@@ -70,3 +70,32 @@
         transform: rotate(360deg)
     }
 }
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 3rem;
+    background-color: #333333;
+    color: white;
+    /* TODO: fix buttons overflowing below the header when window is too small in width */
+}
+
+.float-left {
+    float: left;
+}
+
+.appSelect {
+    border-radius: 5px;
+    height: 3rem;
+    width: 20rem;
+    font-size: 1em;
+    font-weight: 500;
+    font-family: inherit;
+    text-align: center;
+    color: #333;
+    cursor: pointer;
+    background-color: #F8F8F8;
+    border: 2px solid #DBDBDB;
+}

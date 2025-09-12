@@ -10,13 +10,10 @@ export default function EnterNicknamePage() {
 
     const navigate = useNavigate();
     const { state } = useLocation();
-    var code;
 
     useEffect(() => {
         if (!state) {
             navigate("/");
-        } else {
-            code = state.code;
         }
     }, [])
 
