@@ -9,7 +9,11 @@ class LobbyView(APIView):
             return Response({}, status=200)
         return Response({}, status=404)
 
-    def post(self, request, code):
-        lobby = Lobby(lobby_code=code)
+    def post(self, request):
+        host_id = request.data.get("host_id")
+        quiz_id = request.data.get("quiz_id")
+        lobby_code = Lobby.generate_unique_code()
+        
+        lobby = Lobby(lobby_code=lobby_code, quiz_id=quiz_id, host_id=host_id)
         lobby.save()
-        return Response({}, status=200)
+        return Response({"lobby_code": lobby_code}, status=200)

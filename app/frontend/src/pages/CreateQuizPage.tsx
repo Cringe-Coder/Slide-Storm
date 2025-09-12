@@ -2,6 +2,7 @@ import Logo from "../components/Logo";
 import Button from "../components/Button";
 import Select from "../components/Select";
 import { useState } from "react";
+import { createLobby } from "../services/createService";
 
 export default function CreateQuizPage() {
     /* TODO: add dynamic default value from db (instead of "1") */
@@ -28,8 +29,8 @@ export default function CreateQuizPage() {
         <p>
             <Button text="Quiz starten"
                 disabled={selectedQuiz ? false : true}
-                onClick={() => {
-
+                onClick={async () => {
+                    await createLobby({quizId: selectedQuiz ? selectedQuiz : 0, hostId: 1})
                 }} />
         </p>
     </>
