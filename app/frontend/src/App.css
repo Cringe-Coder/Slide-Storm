@@ -24,6 +24,11 @@
     transition: border-color 0.25s;
 }
 
+.appButton:disabled {
+    background-color: #888888;
+    cursor: not-allowed;
+}
+
 .appButton:hover {
     border-color: #DDDDDD;
 }

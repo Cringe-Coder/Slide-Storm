@@ -5,7 +5,7 @@ import { useState } from "react";
 
 export default function CreateQuizPage() {
     /* TODO: add dynamic default value from db (instead of "1") */
-    const [selectedQuiz, setSelectedQuiz] = useState("1")
+    const [selectedQuiz, setSelectedQuiz] = useState(null)
 
     return <>
         <p>
@@ -15,8 +15,9 @@ export default function CreateQuizPage() {
         <Select
             options={
                 [
+                    { displayText: "-", value: "" },
                     { displayText: "quiz 1", value: "1" },
-                    { displayText: "quiz 2", value: "2", defaultValue: true },
+                    { displayText: "quiz 2", value: "2" },
                     { displayText: "quiz 3", value: "3" },
                 ]
             }
@@ -25,9 +26,11 @@ export default function CreateQuizPage() {
             }}
         />
         <p>
-            <Button text="Quiz starten" onClick={() => {
-                
-            }} />
+            <Button text="Quiz starten"
+                disabled={selectedQuiz ? false : true}
+                onClick={() => {
+
+                }} />
         </p>
     </>
 }
