@@ -3,7 +3,7 @@ import mongoengine as me
 
 # Create your models here.
 class Lobby(me.Document):
-    lobby_code = me.IntField(required=True, unique=True, max_length=6)
+    lobby_code = me.IntField(required=True, unique=True, min_value=100000, max_value=999999)
     host_id = me.IntField(required=True)
     quiz_id = me.IntField(required=True)
     

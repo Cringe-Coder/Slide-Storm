@@ -3,10 +3,12 @@ import Button from "../components/Button";
 import Select from "../components/Select";
 import { useState } from "react";
 import { createLobby } from "../services/createService";
+import { useNavigate } from "react-router";
 
 export default function CreateQuizPage() {
     /* TODO: add dynamic default value from db (instead of "1") */
     const [selectedQuiz, setSelectedQuiz] = useState(null)
+    const navigate = useNavigate()
 
     return <>
         <p>
@@ -30,7 +32,8 @@ export default function CreateQuizPage() {
             <Button text="Quiz starten"
                 disabled={selectedQuiz ? false : true}
                 onClick={async () => {
-                    await createLobby({quizId: selectedQuiz ? selectedQuiz : 0, hostId: 1})
+                    let response = await createLobby({ quizId: selectedQuiz ? selectedQuiz : 0, hostId: 1 })
+                    navigate('/lobby/', { state: { code: response.lobby_code } })
                 }} />
         </p>
     </>

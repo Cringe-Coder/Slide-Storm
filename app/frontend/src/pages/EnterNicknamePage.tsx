@@ -35,7 +35,7 @@ export default function EnterNicknamePage() {
                 text={"Beitreten"}
                 onClick={() => {
                     if (nameInput.length > 1) {
-                        console.log(`Correct Name: ${nameInput}`)
+                        navigate("/lobby", {state: {...state, username: nameInput}})
                     } else {
                         console.error("Name has to be atleast 1 character long.")
                     }
