@@ -85,7 +85,15 @@ DATABASES = {
     }
 }
 
-
+LOGGING = {
+    "version": 1,
+    "handlers": {
+        "file": {
+            "class": "logging.FileHandler",
+            "filename": "debug.log",
+        },
+    },
+}
 
 
 # Password validation

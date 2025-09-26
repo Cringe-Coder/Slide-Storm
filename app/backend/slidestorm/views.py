@@ -2,11 +2,15 @@ from django.shortcuts import render
 from rest_framework.views import APIView
 from rest_framework.response import Response
 from slidestorm.models import Lobby
+import logging
 
 class LobbyView(APIView):
     def get(self, request, code):
+        logger = logging.getLogger("file")
         if (Lobby.objects(lobby_code=code)):
+            logger.debug("Sucessfully joined")
             return Response({}, status=200)
+        logger.debug("Failed to join")
         return Response({}, status=404)
 
     def post(self, request):
