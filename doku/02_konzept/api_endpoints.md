@@ -17,7 +17,7 @@ Jeder der genau beschriebenen Endpoints startet mit `/api/`. Dies ist ein Standa
 | --- | --- | --- | --- |
 | `/register` | POST | username, e-mail, password(hashed) | Erstellt einen neuen Benutzer für die Applikation |
 | `/login` | POST | username/email, password(hashed) | Einen bestehenden Benutzer anmelden |
-| `/logout` | POST | JWT (?) | Sich von der Applikation abmelden |
+| `/logout` | POST | - (Token in Header) | Sich von der Applikation abmelden |
 | `/profile` | GET | - | Profildaten für den eigenen Benutzer erhalten |
 
 ### Quiz Management
@@ -25,7 +25,7 @@ Jeder der genau beschriebenen Endpoints startet mit `/api/`. Dies ist ein Standa
 | Endpoint | http Method | Parameter | Beschreibung |
 | --- | --- | --- | --- |
 | `/quiz` | GET | - | Alle Quizze (auf die man Zugriff hat) werden zurückgegeben |
-| `/quiz` | POST | quiz_title, author, questions[question_title, picture, question_type, page, answers[answer_title, is_correct, clicked_count]] | Ein neues Quiz inklusive Fragen und deren ANtworten hinzufügen |
+| `/quiz` | POST | quiz_title, author, questions[question_title, picture, question_type, page, answers[answer_title, is_correct, clicked_count]] | Ein neues Quiz inklusive Fragen und deren Antworten hinzufügen |
 | `/quiz/<id>` | GET | - | Bestimmtes Quiz nach ID zurückgeben |
 | `/quiz/<id>` | PUT | quiz_title, author, questions[question_title, picture, question_type, page, answers[answer_title, is_correct, clicked_count]] | Ein Quiz nach ID bearbeiten |
 | `/quiz/<id>` | DELETE | - | Ein Quiz nach ID löschen |
@@ -43,7 +43,7 @@ Daten, welche von den Spielern oder dem Host an den Server geschickt werden
 
 | channel_name | Payload | Beschreibung |
 | --- | --- | --- |
-| `submit_answer` | question_id, answer_id | Alle Quizze (auf die man Zugriff hat) werden zurückgegeben |
+| `submit_answer` | question_id, answer_id | Übermittelt die Antwort des Spielers für die aktuelle Frage. |
 | `reveal_answer` | - | (Host) Lösung für die jetzige Frage anzeigen |
 | `next_question` | - | (Host) Nächste Frage fragen |
 | `reveal_ranking` | - | (Host) Das Ranking der Spieler anzeigen |
