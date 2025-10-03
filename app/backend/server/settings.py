@@ -38,6 +38,7 @@ INSTALLED_APPS = [
     'rest_framework',
     'channels',
     'slidestorm',
+    'slidestorm_websockets',
 ]
 
 MIDDLEWARE = [
@@ -69,6 +70,22 @@ TEMPLATES = [
 ]
 
 ASGI_APPLICATION = "server.asgi.application"
+
+CHANNEL_LAYERS = {
+    "default": {
+        "BACKEND": "channels.layers.InMemoryChannelLayer",
+    },
+}
+
+# Redis Implementation (needs running redis server)
+#CHANNEL_LAYERS = {
+#    "default": {
+#        "BACKEND": "channels_redis.core.RedisChannelLayer",
+#        "CONFIG": {
+#            "hosts": [("localhost", 6379)],
+#        },
+#    },
+#}
 
 CORS_ALLOWED_ORIGINS = [
     "http://localhost:5173"
